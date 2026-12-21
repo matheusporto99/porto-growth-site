@@ -1,6 +1,22 @@
 {
   "_como_usar": "Escreva temas em 'fila' (um por linha, de cima para baixo). O robô usa o primeiro da fila; se a fila estiver vazia, ele pesquisa no Google sozinho. Temas já publicados vão para 'publicados' automaticamente.",
-  "fila": [],
+  "fila": [
+    "agência de marketing médico",
+    "quanto custa uma agência de marketing médico",
+    "marketing digital para médicos",
+    "como atrair pacientes para o consultório",
+    "tráfego pago para clínicas",
+    "anúncios para médicos",
+    "marketing para consultórios médicos",
+    "como atrair pacientes high ticket",
+    "consultoria de marketing médico",
+    "como atrair pacientes pelo Google",
+    "marketing para clínicas médicas",
+    "como atrair pacientes pelo Instagram",
+    "gestor de tráfego para médicos em Feira de Santana e Salvador",
+    "marketing para dermatologista",
+    "criação de site para médicos"
+  ],
   "publicados": [
     "Como responder o paciente no WhatsApp do consultório sem perder a consulta",
     "Paciente perguntou o valor e sumiu: o que fazer",
